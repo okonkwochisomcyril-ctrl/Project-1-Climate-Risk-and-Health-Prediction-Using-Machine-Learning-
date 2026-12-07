@@ -1,7 +1,7 @@
 # Climate-Sensitive Mortality Classification
 
-## Project objective
-Build a supervised machine-learning classifier to predict whether a historical mortality record is climate-sensitive (`1`) or non-climate-sensitive (`0`) using demographic, geographic and climate-related variables.
+## Project overview
+This project uses supervised machine learning to classify historical mortality records as climate-sensitive (`1`) or non-climate-sensitive (`0`). It explores patterns in the demographic, geographic and climate-related variables available in the supplied modelling data. Predictions describe the supplied target label; they do not establish that climate caused a death.
 
 ## Dataset files
 - `train.csv` — 3,146 labelled records.
@@ -11,6 +11,9 @@ Build a supervised machine-learning classifier to predict whether a historical m
 
 ## Important data limitation
 The extended climate dictionary lists rainfall windows, temperature windows, NDVI, elevation and slope. These feature columns are not included in the supplied `train.csv` or `test.csv`. The notebook uses only columns actually present in the supplied modelling datasets and does not fabricate the missing fields. Supply the corresponding feature table and merge it by `ID` to evaluate those additional variables.
+
+## Technologies
+Python, Jupyter Notebook, Pandas, NumPy, Matplotlib, Seaborn and Scikit-learn.
 
 ## Workflow
 1. Business problem definition and target understanding.
@@ -36,4 +39,4 @@ pip install pandas numpy matplotlib seaborn scikit-learn jupyter
 5. The notebook writes `climate_mortality_predictions.csv` into the project directory.
 
 ## Responsible interpretation
-The target label is modelled as supplied. Predictions are classification aids, not proof that climate caused a death. Review error costs, subgroup performance, temporal/geographic generalisation and probability calibration before operational use.
+Review error costs, subgroup performance, temporal and geographic generalisation, and probability calibration before operational use. This educational model is a classification aid, not a medical diagnosis or proof of climate causation.
