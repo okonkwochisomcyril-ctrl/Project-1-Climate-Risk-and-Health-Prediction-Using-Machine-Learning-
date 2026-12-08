@@ -25,15 +25,6 @@ Python, Jupyter Notebook, Pandas, NumPy, Matplotlib, Seaborn and Scikit-learn.
 7. Stratified cross-validation and hyperparameter tuning.
 8. Hold-out evaluation using accuracy, precision, recall, F1 and ROC-AUC.
 9. Model interpretation and test-set prediction.
-
-## How to run
-1. Install Python 3 and Jupyter Notebook/JupyterLab.
-2. Install dependencies:
-
-```bash
-pip install pandas numpy matplotlib seaborn scikit-learn jupyter
-```
-
 3. Open `climate_mortality_classification.ipynb` in Jupyter.
 4. Run all cells from top to bottom.
 5. The notebook writes `climate_mortality_predictions.csv` into the project directory.
